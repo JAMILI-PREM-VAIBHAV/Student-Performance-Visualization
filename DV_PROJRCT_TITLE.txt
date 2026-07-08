@@ -1,0 +1,16 @@
+Project 5: Student Performance Visualization
+
+Problem Statement: Analyze student marks distribution by subject, gender, and school to uncover performance trends.
+
+Description: Create a dashboard comparing average marks across different subjects, schools, and demographic factors.
+
+Dataset: - Source: https://www.kaggle.com/datasets/spscientist/students-performance-in-exams
+
+Constraints: 
+- Use box plots for subject-wise performance. 
+- Use grouped bar plots for school-wise and gender-wise comparisons. 
+- Must include a histogram for overall performance.
+Viva Questions: 
+1. How did you analyze subject difficulty from the plots? 
+2. Which visualization revealed gender-based trends clearly? 
+3. What insights can the school admin draw from your visuals?
